@@ -1,4 +1,10 @@
-## Hi there 👋
+## 👋 Hi, I'm Maksym Fedunov
+
+Junior Python Developer | FAST API, Django
+Junior Python Developer with experience in Python, Django, and FastAPI. I develop backend logic for web applications, design and integrate RESTful APIs, and work with databases using PostgreSQL and SQLAlchemy. I use Docker for containerization and Git for version control, follow clean code principles, and am highly motivated to learn and grow while building scalable and reliable backend solutions.
+
+🧰 Tech Stack  
+Python | FAST API | Django | Docker | Aiogram3
 
 <!--
 **maksymfedunov/maksymfedunov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
