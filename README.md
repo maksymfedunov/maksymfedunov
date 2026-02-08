@@ -7,12 +7,13 @@ Junior Python Developer with experience in Python, Django, and FastAPI. I develo
 Python | FAST API | Django | Docker | Aiogram3
 
 🗣️ Languages
-
 ![English](https://img.shields.io/badge/English-A2-lightgrey?style=flat-square)
 ![Czech](https://img.shields.io/badge/Czech-B2-blue?style=flat-square)
 ![Ukrainian](https://img.shields.io/badge/Ukrainian-Native-yellow?style=flat-square)
 ![Russian](https://img.shields.io/badge/Russian-Native-yellow?style=flat-square)
 
+📫 How to reach me:  
+[LinkedIn](www.linkedin.com/in/maksym-fedunov) | [Telegram](https://t.me/maks_fedunov) | [Email](maksim.kherson88@gmail.com)
 
 <!--
 **maksymfedunov/maksymfedunov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
